@@ -11,7 +11,6 @@ pubspec.lock
 # IDE
 .idea/
 *.iml
-.vscode/
 .DS_Store
 
 # Platform build output
@@ -22,3 +21,5 @@ android/app/release/
 ios/Pods/
 ios/.symlinks/
 ios/Flutter/ephemeral/
+config.bat
+node_modules
